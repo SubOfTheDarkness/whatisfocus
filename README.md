@@ -172,3 +172,9 @@ hl.bind("SUPER + SHIFT + G", hl.dsp.layout("arrange"))
 Native Dwindle removal is enabled by default and is generally the more balanced option.
 
 The alternative `WHATISFOCUS_CUSTOM_CLOSE=ON` enables an experimental donor-selection mechanism. It is **not recursive** and can produce uneven results in more complicated layouts. It is kept for comparison and experimentation; native Dwindle removal (`OFF`) is recommended.
+
+## AI-assisted development
+
+WhatIsFocus is a human-directed, AI-assisted project.
+
+The concept, design goals, behavior specification, and architectural decisions were defined by the project author. The implementation, including the C++ plugin, build system, and documentation, was developed primarily with the assistance of OpenAI ChatGPT.
