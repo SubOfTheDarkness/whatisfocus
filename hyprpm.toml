@@ -1,0 +1,12 @@
+[repository]
+name = "whatisfocus"
+authors = ["SubOfTheDarkness"]
+
+[whatisfocus]
+description = "Deterministic, geometry-aware dynamic tiling for Hyprland"
+authors = ["SubOfTheDarkness"]
+output = "build/whatisfocus.so"
+build = [
+    "cmake -S . -B build -DHYPRLAND_REQUIRED_VERSION=0.57.2 -DWHATISFOCUS_CUSTOM_CLOSE=OFF",
+    "cmake --build build --parallel"
+]
